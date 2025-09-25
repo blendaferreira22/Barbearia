@@ -1,0 +1,242 @@
+body {
+    margin: 0;
+    padding: 0;
+    z-index:1;
+    box-sizing: border-box;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+
+.paragrafo{
+    font-size:22px;
+    text-align: justify;
+    line-height: 28px;
+}
+
+/*============================SECAO TOPO============================*/
+.secao-banner{
+    width:98.5%;
+    height: 155px;
+    padding:10px;
+    text-align: center;
+    background-color:#0D0D0D;
+    border-radius: 0 0 10px 10px;
+}
+
+.imagem-banner{
+    width:90px;
+    height:80px;
+    padding:4px;
+    border-radius: 20%;
+    border: 4px solid  #ffffff;
+}
+
+.paragrafo-topo{
+    text-align: center;
+    font-size: 20px;
+}
+
+.secao-banner a{
+    color:#ffffff;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    padding: 0 10px;
+    text-decoration:none;
+    font-weight: bold;
+    border-radius:10px;
+    background: #B8860B;
+}
+.secao-banner a:hover{
+    background: #644904;
+    color: rgb(255, 255, 255);
+    font-size:25px;
+    transition: 0.5s;
+}
+
+/*============================SECAO PARALLAX============================*/
+.imagem-parallax{
+    width:100%;
+    height: 100vh;
+    background-image: url('imagens/parallax.png.jpg');
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+/*============================SECAO SOBRE============================*/
+
+.container-sobre{
+    width:97%;
+    height:auto;
+    margin: 0;
+    padding: 20px 16px; 
+    background-color:  #ecc35d7c;
+    color:rgb(37, 37, 37);
+}
+
+.imagem-sobre{
+    width:600px;
+    height:300px;
+    border-radius: 25px 0;
+    border: 1px solid rgb(3, 3, 3);
+}
+
+.titulo-sobre{
+    width:400px;
+    padding: 10px;
+    margin: 20px auto;
+    font-size: 40px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(37, 37, 37);
+    border:1px solid #181817;
+    border-bottom: 5px solid  #181817;
+    border-radius: 30px;
+    background-color:rgba(255, 255, 255, 0.808);
+    
+
+}
+.paragrafo-sobre{
+    width: 900px;
+    padding: 10px;
+    margin: 10px auto;
+    font-size: 23px;
+    text-align: justify;
+}
+.span-texto{
+    color: #B8860B;
+    font-weight: bold;;
+}
+
+/*============================SECAO PARALLAX2============================*/
+.imagem-parallax2{
+    width:100%;
+    height: 100vh;
+    background-image: url('imagens/parallax2.jpeg.jpg');
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+/*============================SECAO SERVICO============================*/
+.container-servicos{
+    width:97.6%;
+    height:400px;
+    margin: 0;
+    padding: 24px 16px; 
+    color:rgb(37, 37, 37);
+    background-color:  #ffffff7e;
+}
+
+.titulo-servicos{
+    width:400px;
+    height: auto;;
+    padding: 10px;
+    margin: 15px auto;
+    font-size: 45px;
+    color: rgb(37, 37, 37);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.lista{
+    width:700px;
+    height:auto;
+    text-align:left;
+    margin: 0 auto;
+    padding: 10px 0;
+    border-style: dashed;   
+    border-width: 2px 0;
+    border-color: black; 
+}
+.listagem-servicos{
+    width:600px;
+    padding:7px 0;
+    margin-left:60px;
+    font-size:20px;
+}
+
+/*============================SECAO PARALLAX3============================*/
+.imagem-parallax3{
+    width:100%;
+    height: 100vh;
+    background-image: url('imagens/parallax3.png.jpg');
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/*============================SECAO CONTATO============================*/
+.container-contatos{
+  width: 97.6%;
+  margin: 0;                    
+  padding: 30px 16px;
+  background:#ecc35d7c;
+  color: #6b4e03;    
+  border-top: 4px solid  #d89d09;              
+  border-bottom: 4px solid  #d89d09;
+}
+.container-contatos p{
+    width:800px;
+    margin:10px auto;
+    padding-bottom:10px;
+    font-size: 22px;
+    text-align: center;
+    line-height: 28px;
+    border-bottom: 2px dashed;
+}
+.titulo-contatos{
+    width:400px;
+    height: auto;
+    padding: 10px;
+    margin: 10px auto;
+    font-size: 50px;
+    font-family: Georgia, 'Times New Roman', Times, serif; 
+}
+.lista-contatos{
+    width:300px;
+    list-style: none;
+    padding: 15px 0;
+    margin: 10px auto;
+    background-color: #aa7b0569;
+    border-radius:10px;
+}
+.listagem-contatos{
+    width:300px;
+    font-size: 18px;
+    margin-left: 25px;
+    margin-top:10px;
+    text-align:left;
+}
+.listagem-contatos a{
+    padding: 0 10px;
+    color:#ffffff;
+    border-radius:10px;
+    background:  #6b4e03d5;
+    text-decoration:none;
+}
+
+.listagem-contatos a:hover{
+    background: #f0ba32;
+    color: rgb(32, 32, 32);
+    border: 1px solid;
+    font-size:20px;
+    transition: 0.5s;
+}
+
+.mapa-contatos{
+    width:800px; 
+    height:250px;
+    border-radius: 2px 20px;
+    padding:6px;
+    border:5px solid #B8860B;
+}
+
+/*============================SECAO RODAPÉ============================*/
+
+footer{
+  margin: 0;                    
+  padding: 10px 0;
+  background: #000000;
+  color:#ff9a16;
+  text-align: center;
+}
